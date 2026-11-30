@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/H7nReu6didpZTpaSL">
+<a href="https://share.google/rDZrT0DJxSqLYZp4u">
   <img src="https://img.shields.io/badge/📚_READ_DOCS-FFB703?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=FB8500" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/H7nReu6didpZTpaSL">
+<a href="https://share.google/rDZrT0DJxSqLYZp4u">
   <img src="https://img.shields.io/badge/🚀_LIVE_API-023047?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=8ECAE6" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/H7nReu6didpZTpaSL">
+<a href="https://share.google/rDZrT0DJxSqLYZp4u">
   <img src="https://img.shields.io/badge/📦_GET_SOURCE-219EBC?style=for-the-badge&logo=github&logoColor=white&labelColor=023047" height="50"/>
 </a>
 
@@ -244,7 +244,7 @@ Open an issue on the GitHub repository with the specific anime ID and the endpoi
 
 <div align="center">
 
-<a href="https://share.google/H7nReu6didpZTpaSL">
+<a href="https://share.google/rDZrT0DJxSqLYZp4u">
   <img src="https://img.shields.io/badge/🚀_EXPLORE_THE_API-FFB703?style=for-the-badge&logo=swagger&logoColor=black&labelColor=FB8500" height="55"/>
 </a>
 
